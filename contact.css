@@ -322,6 +322,14 @@ textarea {
   text-decoration: underline;
 }
 
+.tag {
+  background: var(--secondary-fixed-dim, #adccd0);
+  color: var(--on-secondary-fixed-variant, #2f4b4f);
+  padding: 0.4rem 1rem;
+  border-radius: 2rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
 .btn-resume {
   background: var(--primary);
   color: var(--on-primary);
